@@ -1,0 +1,22 @@
+CYBER RÉVISION — VERSION ANDROID INSTALLABLE (PWA)
+
+CONTENU
+- index.html : le site de révision complet, conservant les questions et corrections.
+- manifest.webmanifest : identité de l'application.
+- service-worker.js : mise en cache pour l'utilisation hors connexion après le premier chargement.
+- icons/ : icônes Android.
+- rappels-cyber-revision.ics : trois rappels quotidiens à 08:00, 13:00 et 20:00 (heure d'Abidjan).
+
+INSTALLATION
+1. Décompressez le dossier.
+2. Publiez tout son contenu sur un hébergement HTTPS (par exemple GitHub Pages).
+   L'installation PWA ne fonctionne pas correctement en ouvrant index.html directement depuis le stockage.
+3. Sur le Samsung, ouvrez l'adresse HTTPS dans Chrome.
+4. Menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+5. Ouvrez rappels-cyber-revision.ics sur le téléphone et importez les 3 événements dans Google Agenda ou Samsung Calendar.
+6. Autorisez les notifications de l'application Calendrier.
+
+À SAVOIR
+Une PWA seule ne peut pas garantir des alarmes quotidiennes exactes lorsque le navigateur est fermé.
+Le fichier calendrier crée donc les rappels récurrents avec alarmes natives de l'agenda Android.
+Les heures sont en fuseau Africa/Abidjan (UTC+0).
